@@ -1,3 +1,5 @@
+
+
 # enhance-axios
 
 #### 介绍
@@ -69,7 +71,7 @@ getMethod2(params).then((res) => {
 
 // 封装3：封装为默认返回提取过的数据
 const getMethod3 = request.getWrap<TestParams, TestResponse>('/api/test')
-// 使用时设置返回服务器端原始数据
+// 使用时设置返回提取过的数据
 getMethod3(params, {
   extractResponse: true,
 }).then((res) => {
